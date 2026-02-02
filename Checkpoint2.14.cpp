@@ -6,12 +6,14 @@
 */
 
 #include <iostream>
+#include <string>
 
 int main()
 {
 // Establishing variables
 
 	char firstInitial, middleInitial, lastInitial;
+	std::string firstName;
 
 // output, input & result
 
@@ -24,8 +26,16 @@ int main()
 	std::cout << "Please enter the initial of your last name: " ;
 		std::cin >> lastInitial;
 
-	std::cout << "Your initials are: " << firstInitial << middleInitial << lastInitial;
+	std::cout << "Finally, please enter your first name: ";
+		std::cin >> firstName;
 
+	//extra line break for readability
+	std::cout << std::endl;
+
+	std::cout << "Your initials are: " << firstInitial << middleInitial << lastInitial << std::endl;
+	std::cout << "Your first name is: " << firstName << std::endl;
+
+	return 0;
 }
 
 
